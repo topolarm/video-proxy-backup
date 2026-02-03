@@ -1,0 +1,21 @@
+[project]
+name = "video-proxy-backup"
+version = "1.0.0"
+description = "Video proxy converter with Google Drive backup"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.6.0",
+    "google-api-python-client>=2.100.0",
+    "google-auth-oauthlib>=1.1.0",
+    "google-auth-httplib2>=0.1.1",
+]
+
+[project.scripts]
+video-proxy-backup = "video_proxy_backup.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/video_proxy_backup"]
